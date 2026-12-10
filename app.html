@@ -6,7 +6,9 @@
 <style>
 *{box-sizing:border-box}body{background:#191b1b;color:#f7eddb;font:1.1rem/1.5 Georgia,serif;margin:0}main{max-width:52rem;margin:auto;padding:clamp(1.3rem,5vw,4rem)}h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1;margin-bottom:1rem}form{display:flex;gap:1rem;flex-wrap:wrap;padding:1.3rem 0;border-block:1px solid #99896e}label{flex:1;min-width:9rem}select{display:block;width:100%;padding:.6rem;margin-top:.3rem;color:#24221d;background:#f7eddb;font:inherit}li{padding:.8rem 0;border-bottom:1px solid #575348}ul{list-style:none;padding:0}strong{color:#ffd699}
 </style>
-<main><h1>Noir Movie Finder</h1><p>Choose a mood and see which noirs and suspense films fit your evening.</p>
+<main>
+  <a href="scratch.html" style="color: #ffd699;">← Back to Cam’s Guide to Film Noir</a>
+  <h1>Noir Movie Finder</h1><p>Choose a mood and see which noirs and suspense films fit your evening.</p>
 <form><label>Mood<select id="mood"><option>Any</option></select></label><label>Genre<select id="genre"><option>Any</option></select></label><label>Maximum runtime<select id="limit"><option value="999">Any length</option><option value="100">100 minutes</option><option value="120">2 hours</option></select></label></form>
 <p id="summary" role="status"></p><ul id="results"></ul></main>
 <script>
