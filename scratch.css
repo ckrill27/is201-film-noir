@@ -31,3 +31,9 @@ a {
   color: #e7c98a;
   text-underline-offset: 0.2em;
 }
+.film-title {
+  margin: 0.5rem 0 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-left: 3px solid #d6b779;
+  background-color: #292725;
+}
